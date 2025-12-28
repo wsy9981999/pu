@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GoORMHelperCache">
+    <option name="schemaMapping">
+      <map>
+        <entry key="sCmd">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/internal/cmd/cmd.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="sCmdInput">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/internal/cmd/cmd.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="sCmdOutput">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/internal/cmd/cmd.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="sInt">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/internal/cmd/Int.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="sIntInput">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/internal/cmd/Int.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="sIntOutput">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/internal/cmd/Int.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="sString">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/internal/cmd/string.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="sStringInput">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/internal/cmd/string.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="sStringOutput">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/internal/cmd/string.go" />
+            </set>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="scannedPathMapping">
+      <map>
+        <entry key="file://$PROJECT_DIR$/internal/cmd.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1766835487174" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/internal/cmd/Int.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1766924175390" />
+              <option name="schema">
+                <list>
+                  <option value="sInt" />
+                  <option value="sIntInput" />
+                  <option value="sIntOutput" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/internal/cmd/cmd.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1766836353397" />
+              <option name="schema">
+                <list>
+                  <option value="sCmd" />
+                  <option value="sCmdInput" />
+                  <option value="sCmdOutput" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/internal/cmd/string.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1766921565761" />
+              <option name="schema">
+                <list>
+                  <option value="sString" />
+                  <option value="sStringInput" />
+                  <option value="sStringOutput" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/main.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1766923296163" />
+            </ScannedPath>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="tableStructMapping">
+      <map>
+        <entry key="s_cmd" value="sCmd" />
+        <entry key="s_cmd_input" value="sCmdInput" />
+        <entry key="s_cmd_output" value="sCmdOutput" />
+        <entry key="s_int" value="sInt" />
+        <entry key="s_int_input" value="sIntInput" />
+        <entry key="s_int_output" value="sIntOutput" />
+        <entry key="s_string" value="sString" />
+        <entry key="s_string_input" value="sStringInput" />
+        <entry key="s_string_output" value="sStringOutput" />
+      </map>
+    </option>
+    <option name="lastTimeChecked" value="1766834961614" />
+  </component>
+</project>
